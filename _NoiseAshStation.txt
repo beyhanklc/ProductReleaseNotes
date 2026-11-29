@@ -1,6 +1,62 @@
 
+version 1.0.11
+- Fixed: Settings page freezing when selecting products or navigating the uninstall list
+- Fixed: Interrupted installations incorrectly marked as complete on Windows
+- Improved: Detection and repair of interrupted Windows installations
+- Improved: Settings page responsiveness
 
+
+version 1.0.10
+- Fixed: Uninstalling a product could remove plug-ins still required by another installed product
+- Fixed: Multi-plug-in products incorrectly shown as installed when required members were missing
+- Fixed: Incomplete macOS plug-in bundles not being offered for repair
+- Improved: Protection against incomplete installations following an interruption on macOS
+
+
+version 1.0.9
+- Fixed: Product ownership and license synchronization on initial login
+- Fixed: Incorrect installation status for incomplete or corrupted plug-ins
+- Improved: Installation verification and repair functionality
+
+
+version 1.0.8
+- Improved: Windows user identity handling
+- Improved: Safe removal of legacy installation files
+- Improved: File integrity verification and protection
+- Fixed: File read/write errors
+
+
+version 1.0.7
+- Added: Windows AllSigned security policy support
+- Added: Native Windows helper for system operations
+- Improved: Installation and archive verification
+- Improved: Installation security and reliability
+
+
+version 1.0.6
+- Improved: Archive verification
+- Improved: Overall system reliability
+
+
+version 1.0.4
+- Added: Windows ConstrainedLanguage mode support
+- Improved: Unicode and special character support in file paths
+- Improved: Archive and metadata verification
+- Fixed: PowerShell encoding and file path handling issues
+
+
+version 1.0.3
+- Fixed: Login and authentication issues
+
+version 1.0.2
+- Added: License-based product visibility
+
+version 1.0.1
+- Improved: Legacy plug-in detection and cleanup on Windows
+- Improved: Offline installation
+- Improved: Installation rollback mechanism
+- Fixed: AAX installation detection
+- Fixed: Multiple installation-related issues
 
 version 1.0.0
-
-- Initial release
+- Initial Release
