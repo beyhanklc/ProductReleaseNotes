@@ -1,4 +1,12 @@
 
+version 3.0.1
+
+- Fixed: Tooltip clipping in the bottom control bar and L/R, M/S controls
+- Fixed: Incorrect EQ labels and filter shape tooltips
+- Fixed: Preamp model selection issues
+- Fixed: Incorrect mouse cursor behavior on the FOCUS control
+- Fixed: Optical compressor naming inconsistency
+
 
 version 3.0.0
 
